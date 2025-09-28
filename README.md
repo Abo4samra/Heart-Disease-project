@@ -5,13 +5,13 @@ It includes data preprocessing, feature selection, supervised & unsupervised lea
 
 File Structure:
 
-Heart_Disease_Project/ 
+Heart_Disease_Project//
 
-│── data/ 
+│── data// 
 
 ├── heart_disease.csv 
 
-│── notebooks/   
+│── notebooks//   
 
 ├── 01_data_preprocessing.ipynb 
 
@@ -25,11 +25,11 @@ Heart_Disease_Project/
 
 ├── 06_hyperparameter_tuning.ipynb 
 
-│── models/  
+│── models//  
 
 ├── final_model.pkl 
 
-│── results/    
+│── results//    
 
 ├── evaluation_metrics.txt 
 
@@ -38,6 +38,7 @@ Heart_Disease_Project/
 │── requirements.txt
 
 features:
+
 1-Data preprocessing & cleaning
 
 2-PCA analysis for dimensionality reduction
