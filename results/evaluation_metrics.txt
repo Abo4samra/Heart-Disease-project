@@ -1,0 +1,12 @@
+Heart Disease Prediction - Evaluation Metrics
+
+Best Model: Random Forest (GridSearchCV)
+Accuracy   : 0.885
+Precision  : 0.878
+Recall     : 0.906
+F1 Score   : 0.892
+ROC-AUC    : 0.94
+
+Confusion Matrix:
+[[29  4]
+ [ 5 23]]
