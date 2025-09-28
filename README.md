@@ -6,7 +6,6 @@ It includes data preprocessing, feature selection, supervised & unsupervised lea
  File Structure:
 Heart_Disease_Project/ 
 │── data/ 
-│   
 ├── heart_disease.csv 
 │── notebooks/   
 ├── 01_data_preprocessing.ipynb 
